@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Love Countdown ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hearts"></div>
+
+<nav>
+    <h1>❤️ Our Love Story ❤️</h1>
+    <button id="themeBtn">🌙</button>
+</nav>
+
+<section class="love-calculator">
+
+<h2>💕 Love Calculator</h2>
+
+<input type="text" id="name1" placeholder="Your Name">
+
+<input type="text" id="name2" placeholder="Her Name">
+
+<button onclick="calculateLove()">
+Calculate Love ❤️
+</button>
+
+<button onclick="unlockLetter()">
+Open Secret Letter
+</button>
+
+<div id="secret"></div>
+
+<h2>📸 Upload Memories</h2>
+
+<input type="file"
+id="upload"
+accept="image/*"
+multiple>
+
+<div id="gallery"></div>
+
+<h3 id="result"></h3>
+
+</section>
+
+<section class="anniversary">
+
+<h2>📅 Our Anniversary</h2>
+
+<input type="date" id="anniversaryDate">
+
+<button onclick="daysTogether()">
+Calculate
+</button>
+
+<h3 id="daysResult"></h3>
+
+</section>
+
+<section class="hero">
+    <h2>Forever Starts In...</h2>
+
+    <div class="countdown">
+        <div>
+            <span id="days">00</span>
+            <p>Days</p>
+        </div>
+
+        <div>
+            <span id="hours">00</span>
+            <p>Hours</p>
+        </div>
+
+        <div>
+            <span id="minutes">00</span>
+            <p>Minutes</p>
+        </div>
+
+        <div>
+            <span id="seconds">00</span>
+            <p>Seconds</p>
+        </div>
+    </div>
+
+    <button onclick="showLetter()">💌 Open Love Letter</button>
+</section>
+
+<section>
+
+<h2>🌍 Our Journey</h2>
+
+<div class="timeline">
+
+<div class="event">
+❤️ First Meet - Jan 2024
+</div>
+
+<div class="event">
+🌹 First Date - Mar 2024
+</div>
+
+<div class="event">
+💕 Relationship Started
+</div>
+
+<div class="event">
+🎂 First Birthday Together
+</div>
+
+<div class="event">
+💍 Future Proposal
+</div>
+
+</div>
+
+</section>
+
+<section class="gallery">
+    <h2>📸 Our Memories</h2>
+
+    <div class="photos">
+        <img src="images/photo1.jpg">
+        <img src="images/photo2.jpg">
+        <img src="images/photo3.jpg">
+    </div>
+</section>
+
+<section class="rose">
+    <h2>🌹 A Rose For You</h2>
+    <button onclick="sendRose()">Send Rose</button>
+    <h3 id="roseMessage"></h3>
+</section>
+
+<section class="music">
+    <button onclick="toggleMusic()">🎵 Play Music</button>
+    <audio id="bgMusic" loop>
+        <source src="music/love-song.mp3" type="audio/mp3">
+    </audio>
+</section>
+
+<div id="letterPopup" class="popup">
+    <div class="popup-content">
+        <span onclick="closeLetter()">&times;</span>
+
+        <h2>💖 My Love Letter</h2>
+
+        <p>
+        Every moment with you feels like a beautiful dream.
+        Thank you for bringing happiness, laughter,
+        and endless love into my life.
+        You are my favorite person, my safe place,
+        and my forever.
+        ❤️
+        </p>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/fireworks-js@2.10.0/dist/index.umd.js"></script>
+</body>
+</html>

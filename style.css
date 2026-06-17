@@ -1,0 +1,208 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+min-height:100vh;
+overflow-x:hidden;
+transition:0.5s;
+}
+
+.dark{
+background:linear-gradient(135deg,#1e1e1e,#3c3c3c);
+color:white;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 50px;
+font-size:22px;
+color:white;
+}
+
+#themeBtn{
+padding:10px 15px;
+border:none;
+border-radius:50%;
+cursor:pointer;
+}
+
+.hero{
+text-align:center;
+padding:80px 20px;
+}
+
+.hero h2{
+font-size:40px;
+margin-bottom:30px;
+color:white;
+}
+
+.countdown{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.countdown div{
+background:white;
+padding:20px;
+border-radius:20px;
+width:120px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.countdown span{
+font-size:35px;
+font-weight:bold;
+color:#ff4d6d;
+}
+
+.hero button{
+margin-top:30px;
+padding:15px 30px;
+border:none;
+border-radius:30px;
+background:#ff4d6d;
+color:white;
+cursor:pointer;
+font-size:18px;
+}
+
+.gallery{
+padding:50px;
+text-align:center;
+}
+
+.photos{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:20px;
+}
+
+.photos img{
+width:300px;
+height:200px;
+object-fit:cover;
+border-radius:20px;
+transition:0.4s;
+}
+
+.photos img:hover{
+transform:scale(1.1);
+}
+
+.rose{
+text-align:center;
+padding:50px;
+}
+
+.music{
+text-align:center;
+padding-bottom:50px;
+}
+
+.music button,
+.rose button{
+padding:15px 25px;
+border:none;
+border-radius:30px;
+background:#ff4d6d;
+color:white;
+cursor:pointer;
+}
+
+.popup{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+}
+
+.popup-content{
+background:white;
+padding:30px;
+width:80%;
+max-width:500px;
+margin:100px auto;
+border-radius:20px;
+text-align:center;
+}
+
+.popup-content span{
+float:right;
+font-size:30px;
+cursor:pointer;
+}
+
+.hearts::before,
+.hearts::after{
+content:"❤️";
+position:fixed;
+font-size:30px;
+animation:float 8s infinite linear;
+}
+
+.hearts::after{
+left:80%;
+animation-delay:3s;
+}
+
+.heart{
+
+position:fixed;
+bottom:-50px;
+font-size:25px;
+
+animation:float linear infinite;
+}
+
+.timeline{
+
+width:80%;
+margin:auto;
+}
+
+.event{
+
+background:white;
+
+padding:20px;
+
+margin:20px;
+
+border-left:5px solid pink;
+
+border-radius:10px;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+}
+
+100%{
+transform:translateY(-120vh);
+}
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+}
+100%{
+transform:translateY(-100px);
+}
+}
